@@ -1,0 +1,63 @@
+
+#projects{
+    background-color: #ffffff;
+    display: grid;
+    grid-template-rows: 50px 1fr;
+}
+
+#projects #projects-content{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-content: space-evenly;
+    align-content: center;
+    padding: 30px;
+}
+
+#projects-content .card{
+    background-color: var(--color-2);
+    border-radius: 30px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+#projects-content .card:hover{
+    box-shadow: 5px 5px 20px var(--color-3);
+    transform: translateY(-10px);
+    transition: 0.3s ease-in-out;
+}
+
+#projects-content .card .title-card{
+    font-weight: 600;
+}
+
+#projects-content .card .more{
+    margin-top: 25px;
+}
+
+#projects-content .card .more:hover{
+   scale: 1.05;
+   transition: all 0.3s ease-in-out;
+}
+
+#projects-content .card .more:hover a{
+    background-color: var(--color-4);
+}
+
+#projects-content .card a{
+    color: var(--color-2);
+    background-color: var(--color-3);
+    padding: 15px 30px;
+    border-radius: 15px;
+}
+
+#projects-content .card .image-card img{
+    height: 300px;
+    border: solid 3px #ffffff;
+}
+
+#projects-content .card .detail-card{
+    max-width: 50ch;
+}

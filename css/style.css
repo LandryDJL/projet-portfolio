@@ -1,0 +1,135 @@
+/*Variables */
+:root{
+    --color-1: #141414;
+    --color-2: #f3f3f3;
+    --color-3: #046fb2;
+    --color-4: #2caeff;
+    --color-5: #424242; 
+}
+
+/* General styling */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Poppins;
+    background-color: var(--color-2);
+    color: var(--color-1);
+    scroll-behavior: smooth;
+}
+
+
+a{
+    text-decoration: none;
+    color: var(--color-2);
+}
+
+span{
+    color: var(--color-4);
+}
+
+section{
+    height: 100dvh;
+    transition: scroll 0.5s ease-in-out;
+    text-align: center;
+    padding-top: 120px;
+}
+
+section .titre-section{
+    color: var(--color-3);
+    font-size: 1.7rem;
+
+}
+
+#about-text, #projrct-content, #skills-content {
+    display: flex;
+}
+
+/* Top nav bar */
+header{
+    background-color: var(--color-1);
+    padding: 25px;
+    color: var(--color-2);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.menu-toggle {
+font-size: 24px;
+background: none;
+border: none;
+color: var(--color-2);
+cursor: pointer;
+display: none;
+}
+
+.nav-links {
+list-style: none;
+display: flex;
+gap: 20px;
+text-align: center;
+background-color: var(--color-1);
+align-content: center;  
+}
+
+.top-nom{
+    font-size: 2rem;
+    font-weight: 800;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+header #navbar{
+    font-weight: 600;
+    display: flex;
+    align-content: center;
+}
+
+header #navbar .nav-links li:hover a{
+    color: var(--color-4);
+    transition: 0.5s ease-in-out;
+}
+
+header #navbar .nav-links li:hover a .underline{
+    transition: all 0.5s ease-in-out;
+    opacity: 1;
+}
+
+.active{
+    color: var(--color-4);
+}
+.active .underline{
+    opacity: 1;
+}
+
+.underline{
+    background-color: var(--color-4);
+    width: 100%;
+    height: 1px;
+    opacity: 0;
+}
+
+/* footer */
+footer{
+    background-color: var(--color-1);
+    color: var(--color-2);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nom{
+    font-weight: 800;
+}

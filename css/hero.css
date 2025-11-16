@@ -1,0 +1,65 @@
+
+#hero{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: #ffffff;
+    padding-top: 0;
+}
+
+#hero-text{
+    font-size: 2rem;
+    text-align: center;
+    padding-top: 40%;
+    padding-left: 20%;
+    grid-area: 1/1/2/2;
+}
+
+#hero-text:hover #firstname{
+    font-weight: 600;
+}
+
+#hero-text #projects-link{
+    margin-top: 30px;
+}
+
+#hero-text #projects-link:hover{
+    scale: 1.05;
+    transition: all 0.3s ease-in-out;
+}
+
+#hero-text #projects-link:hover a{
+    background-color: var(--color-4);
+}
+
+#hero-text #projects-link a{
+    opacity: 1;
+    color: var(--color-2);
+    background-color: var(--color-3);
+    padding: 15px 30px;
+    border-radius: 15px;
+}
+
+#hero-illustration{
+    justify-content: center;
+    align-content: center;
+}
+
+#hero-illustration img{
+    width: 600px;
+}
+
+#hero-illustration img:hover{
+    animation: hero-anim 2s ease-in-out infinite;
+}
+
+@keyframes hero-anim {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-30px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}

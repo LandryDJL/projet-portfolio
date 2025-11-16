@@ -1,0 +1,55 @@
+
+#about{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: var(--color-2);
+}
+
+#about-content{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+#about-content #about-text{
+    font-size: 1.2rem;
+    display: block;
+    margin-top: 30%;
+    margin-right: 20%;
+    text-align: center;
+}
+
+#download-cv-link{
+    margin-top: 50px;
+}
+
+#about-content #about-text #download-cv-link:hover{
+    scale: 1.05;
+    transition: all 0.3s ease-in-out;
+}
+
+#about-content #about-text #download-cv-link:hover a{
+    background-color: var(--color-3);
+    background-color: var(--color-4);
+}
+
+#about-content #about-text a{
+    opacity: 1;
+    color: var(--color-2);
+    background-color: var(--color-3);
+    padding: 25px 40px;
+    border-radius: 15px;
+}
+
+
+#about-content #about-Photo{
+    align-content: center;
+    justify-content: center;
+}
+
+#about-content #about-Photo img{
+    width: 400px;
+    border-radius: 50%;
+    border: solid 10px var(--color-4);
+    margin-top: 20%;
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="FR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/projects.css " />
+    <link rel="stylesheet" href="css/skills.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,400;1,600;1,800&family=Quicksand:wght@700&display=swap" rel="stylesheet">
+    <script src="js/script.js" defer></script>
+    <title>Portfolio - Landry Dally</title>
+  </head>
+  <body >
+    <header >
+      <a href="index.html" class="top-nom"><div>Landry <span id="lastname"> DALLY</div></span></a>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <nav class="navbar">
+        <ul class="nav-links" id="nav-links">
+          <li>
+            <a href="#hero" class="active nav-link">Accueil <div class="underline"></div></a>
+          </li>
+          <li>
+            <a href="#about" class="nav-link">A propos <div class="underline"></div></a>
+          </li>
+          <li>
+            <a href="#projects" class="nav-link projects">Projets <div class="underline"></div></a>
+          </li>
+          <li>
+            <a href="#skills" class="nav-link">Compétences <div class="underline"></div></a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link">Contact <div class="underline"></div></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <div id="hero-illustration">
+            <img src="images/webdev.png" alt="Illustration Web Dev Hero" />
+        </div>
+        <div id="hero-text">
+          Je suis <span id="firstname">Landry</span>, Développeur en devenir passionne par le Web et le Design ! <br/>
+          <div id="projects-link"><a id="link-to-projects" href="#projects">Voir mes Projets</a></div>
+        </div>
+      </section>
+      <section id="about">
+        <h2 class="titre-section">A PROPOS</h2>
+        <div id="about-content">
+          <div id="about-Photo">
+              <img id="profil-pic" src="images/DJL.png" alt="photo de profil" />
+          </div>
+          <div id="about-text">
+            <p>
+              Je me nomme <span id="fullname">Landry Dally</span>, passionné par la création de sites web modernes et interactifs.
+            </p>
+            <p>
+              Je suis actuellement étudiant en 
+              <span class="webdev"> Développement web</span>, et je cherche à améliorer mes compétences en HTML, CSS et JavaScript.
+            </p>
+            <p>
+              MoMon objectif est de devenir un développeur web professionnel et de contribuer a des projets innovants.
+            </p>
+            <div id="download-cv-link"><a href="file/Landry Dally Resume FR.pdf" download target="_blank">Telecharger mon CV</a></div>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <h2 class="titre-section">PROJETS</h2>
+        <div id="projects-content">
+          <div class="card">
+            <div class="title-card">Information Cote d'Ivoire</div>
+            <div class="image-card"><img src="images/website.jpg" alt="Info CI"></div>
+            <div class="detail-card">Une page web donnant quelques informations sur de la Cote d'Ivoire</div>
+            <div class="more"><a href="https://landrydjl.github.io/wdd131/place" target="_blank">Voir plus</a></div>
+          </div>
+          <div class="card">
+            <div class="title-card">Formulaire d’évaluation de produits</div>
+            <div class="image-card"><img src="images/form.jpg" alt="formulaire d’évaluation de produits"></div>
+            <div class="detail-card">Une page web présentant un formulaire d’évaluation d'un produit</div>
+            <div class="more"><a href="https://landrydjl.github.io/wdd131/form" target="_blank">Voir plus</a></div>
+          </div>
+          <div class="card">
+            <div class="title-card">Site Web de Rafting</div>
+            <div class="image-card"><img src="images/rafting.jpg" alt="rafting"></div>
+            <div class="detail-card">Un site web donnant des informations sur quelques endroits pour pratiquer le rafting en eaux vives.</div>
+            <div class="more"><a href="https://landrydjl.github.io/WDD-130/wwr/index.html" target="_blank">Voir plus</a></div>
+          </div>
+        </div>
+      </section>
+      <section id="skills">
+        <h2 class="titre-section">COMPETENCES</h2>
+        <div id="skills-content">
+          <div class="hard-skills-block">
+            <div class="skill-title">Hard skills</div>
+            <div class="skill">
+              <img src="images/html-5.svg" alt="Html icon" />
+              <span class="skill-name">HTML 5</span>
+              <span class="bar"
+                ><span class="html-filler filler"></span
+              ></span>
+            </div>
+            <div class="skill">
+              <img src="images/css-3.svg" alt="CSS icon" />
+              <span class="skill-name">CSS 3</span>
+              <span class="bar"><span class="css-filler filler"></span></span>
+            </div>
+            <div class="skill">
+              <img src="images/javascript.svg" alt="JS icon" />
+              <span class="skill-name">JavaScript</span>
+              <span class="bar"><span class="js-filler filler"></span></span>
+            </div>
+            <div class="skill">
+                <img
+                  src="images/illustrator.svg"
+                  alt="Illustrator icon"
+                />
+                <span class="skill-name">Adobe Illustrator</span>
+                <span class="bar"
+                  ><span class="illustrator-filler filler"></span
+                ></span>
+              </div>
+              <div class="skill">
+                <img src="images/photoshop.svg" alt="Photoshop icon" />
+                <span class="skill-name">Adobe Photoshop</span>
+                <span class="bar"
+                  ><span class="photoshop-filler filler"></span
+                ></span>
+              </div>
+              <div class="skill">
+                <img src="images/canvaBlue.svg" alt="Canva icon" />
+                <span class="skill-name">Canva</span>
+                <span class="bar"
+                  ><span class="canva-filler filler"></span
+                ></span>
+              </div>
+          </div>
+          <div class="soft-skills-block">
+            <div class="skill-title">Soft skills</div>
+            <div class="skill">
+              <img src="images/teamwork.svg" alt="teamwork icon" />
+              <span class="skill-name">Travail en équipe</span>
+              <span class="bar"
+                ><span class="teamwork-filler filler"></span
+              ></span>
+            </div> 
+            <div class="skill">
+              <img src="images/time-management.svg" alt="time-management icon" />
+              <span class="skill-name">Gestion du temps</span>
+              <span class="bar"
+                ><span class="time-management-filler filler"></span
+              ></span>
+            </div>
+            <div class="skill">
+              <img src="images/problem-solving.svg" alt="problem-solving icon" />
+              <span class="skill-name">Résolution de Problème</span>
+              <span class="bar"
+                ><span class="problem-solving-filler filler"></span
+              ></span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div id="contact-content">
+          <p id="contact-message">
+            Vous avez un projet en tête?<br/>
+            <span>N'hésitez pas à me contacter !</span>
+          </p>
+          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" onsubmit="">
+            <input type="hidden" name="access_key" value="30705088-28bb-4f85-9a7b-b39a83eae5e5">
+            <div class="form-group name">
+              <label for="nom">Nom:</label><br/>
+              <input id="nom" type="text" required>
+            </div>
+            <div class="form-group mail">
+              <label for="email">Adresse Email:</label><br/>
+              <input id="email" type="email" required>
+            </div>
+            <div class="form-group sujet">
+              <label for="sujet">Sujet:</label><br/>
+              <input id="sujet" type="text">
+            </div>
+            <div class="form-group message">
+              <label for="message">Message:</label><br/>
+              <textarea name="message" id="message" required></textarea>
+            </div>
+            <input class="submit-form" type="submit" value="Envoyer votre message">
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Designed by <span class="nom">Landry Dally</span> with HTML, CSS et JS</p>
+      <p>Tous droits reserves - <span class="year"> </span></p>
+    </footer>
+  </body>
+</html>
+ 
